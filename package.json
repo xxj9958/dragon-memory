@@ -1,0 +1,5 @@
+{
+  "name":"dragon-memory","private":true,"version":"1.0.0",
+  "engines":{"node":">=22.13"},
+  "scripts":{"test":"node --test test.cjs"}
+}
